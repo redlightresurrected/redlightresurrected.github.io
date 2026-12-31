@@ -5,7 +5,7 @@ window.REDLIGHT_LINKS = Object.freeze({
   register: "",      // Separate, öffentliche Registrierungsseite
   login: "",         // Separates Kontenportal
   // Download-Links gehören nicht hierher. Sie werden mit Download-Links.py verschlüsselt in assets/zugang.js abgelegt.
-  discord: "",       // Öffentliche Community-Einladung
+  discord: "https://discord.gg/gEYpcujRxZ",       // Öffentliche Community-Einladung
   rules: "",         // Ausführliche Serverregeln
   imprint: "",       // Veröffentlichtes Impressum des Betreibers
   privacy: "",       // Datenschutzhinweise des Betreibers
