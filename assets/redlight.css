@@ -388,6 +388,13 @@ time { color: #e7bd7b; font-size: .94em; font-weight: 500; line-height: 1.15; di
 .download-copy .button { width: 100%; --height: clamp(74px,7vw,133px); font-size: clamp(1.34rem,2.36vw,2.8rem); padding-inline: 1em; }
 .download-copy .button img { width: 1.28em; }
 .download-copy p { margin: .87em auto 0; font-size: 1.07em; text-wrap: balance; text-shadow: 0 1px 5px #000,0 1px 8px #000; }
+.unlock label { display: block; margin-bottom: .45em; font-family: var(--serif); font-size: 1.2em; }
+.unlock input { width: 100%; padding: .75em .9em; margin-bottom: .8em; border: 1px solid var(--bronze); background: #0d090dd9; color: inherit; font: inherit; text-align: center; }
+.unlock input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.unlock input[aria-invalid="true"] { border-color: #e0605c; }
+.unlock .button { cursor: pointer; border: 0; background: none; }
+.unlock .unlock-message { color: #ffb3a8; }
+.unlock .unlock-message:empty { display: none; }
 .download-copy [data-size] { font-family: var(--serif); font-size: 1.25em; }
 .launcher {
   position: relative;

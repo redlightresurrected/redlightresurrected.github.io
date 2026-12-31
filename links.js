@@ -4,8 +4,7 @@
 window.REDLIGHT_LINKS = Object.freeze({
   register: "",      // Separate, öffentliche Registrierungsseite
   login: "",         // Separates Kontenportal
-  download: "",      // Nur ein für alle freigegebenes Spielpaket
-  downloadSize: "",  // Optional, z. B. die aktuelle Paketgröße in GB
+  // Download-Links gehören nicht hierher. Sie werden mit Download-Links.py verschlüsselt in assets/zugang.js abgelegt.
   discord: "",       // Öffentliche Community-Einladung
   rules: "",         // Ausführliche Serverregeln
   imprint: "",       // Veröffentlichtes Impressum des Betreibers
