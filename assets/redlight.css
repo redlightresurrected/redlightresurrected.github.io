@@ -215,6 +215,7 @@ main { position: relative; min-width: 0; isolation: isolate; }
 }
 .actions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .55vw; margin: clamp(1.2rem, 2vw, 2.3rem) 0 0 -2%; }
 .actions .button { padding-inline: 0; }
+.actions [data-destination="discord"] { grid-column: 1 / -1; justify-self: center; width: 60%; }
 .alpha {
   display: flex;
   align-items: center;
